@@ -59,7 +59,7 @@ Artificial intelligence begins with defining a **target property**. By loading a
                 dbc.Row(
                     dbc.Col(
                         dcc.Markdown(
-                            f"""Note that calculating the target property of new materials with FHI-aims on the fly requires FHI-aims and a jobflow-remote project to be set up for the app, see the [documentation](https://fhi-aims-club.gitlab.io/sisso-web-app/sisso-active-learning-workflow/usage/fhi-aims/). Without them, the precalculated data of the projects can be used. If you need help with the FHI-aims calculations, please contact us by clicking the **Contact Us** button on the left.""",
+                            f"""Note that calculating the target property of new materials with FHI-aims on the fly requires FHI-aims and a jobflow-remote project to be set up for the app, see the [documentation](https://nomad-at-bifold.github.io/SISSO-AL-app/usage/fhi-aims/). Without them, the precalculated data of the projects can be used. If you need help with the FHI-aims calculations, please contact us by clicking the **Contact Us** button on the left.""",
                             style={"marginTop": 10, "marginBottom": 0},
                         ),
                         width={"size": 12},

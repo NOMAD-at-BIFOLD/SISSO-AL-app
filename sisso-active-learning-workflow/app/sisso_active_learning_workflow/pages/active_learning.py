@@ -406,7 +406,7 @@ The **Calculation Method** determines the value of the target property of a mate
     If the target property is already calculated and provided in the candidate materials spreadsheet. The app copies this precalculated value directly into the dataset.
   
   - **On-the-Fly Calculation:**  
-    Alternatively, the target property can be calculated in real-time using the **FHI-aims** package (the **FHI-aims Workflow** option). This option requires FHI-aims and a jobflow-remote project to be set up for the app, and additional computational resources, see the [documentation](https://fhi-aims-club.gitlab.io/sisso-web-app/sisso-active-learning-workflow/usage/fhi-aims/).
+    Alternatively, the target property can be calculated in real-time using the **FHI-aims** package (the **FHI-aims Workflow** option). This option requires FHI-aims and a jobflow-remote project to be set up for the app, and additional computational resources, see the [documentation](https://nomad-at-bifold.github.io/SISSO-AL-app/usage/fhi-aims/).
                                  """
                                                 ),
                                             ),

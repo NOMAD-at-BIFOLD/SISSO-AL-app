@@ -3,7 +3,7 @@ site_description: Active learning of materials properties with the SISSO web app
 
 site_dir: public
 
-site_url: https://fhi-aims-club.gitlab.io/tutorials/sisso-webapp-tutorial
+site_url: https://nomad-at-bifold.github.io/SISSO-AL-app/tutorial/
 
 nav:
   - Home: index.md
@@ -23,10 +23,10 @@ theme:
 # to be in that folder.
 docs_dir: Tutorial
 
-repo_url: https://gitlab.com/FHI-aims-club/tutorials/sisso-webapp-tutorial
+repo_url: https://github.com/NOMAD-at-BIFOLD/SISSO-AL-app
 
-repo_name: 'GitLab'
-edit_uri: '-/edit/main/Tutorial/'
+repo_name: 'GitHub'
+edit_uri: 'edit/main/tutorial/Tutorial/'
 
 markdown_extensions:
   - admonition

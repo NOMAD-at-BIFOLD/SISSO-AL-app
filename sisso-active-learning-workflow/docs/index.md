@@ -40,7 +40,7 @@ flowchart LR
 | **Downloads**       | download the FHI-aims outputs, the SISSO models and the data files             |
 
 They are described in detail in the [walkthrough](usage/walkthrough.md). The standalone 
-[Tutorial](https://fhi-aims-club.gitlab.io/tutorials/sisso-webapp-tutorial/) is also available.
+[Tutorial](https://nomad-at-bifold.github.io/SISSO-AL-app/tutorial/) is also available.
 
 ## Architecture
 
@@ -71,7 +71,7 @@ flowchart TB
 * [Install the application](installation/prerequisites.md) and
   [run it](usage/running.md).
 * Follow the [walkthrough](usage/walkthrough.md) or a 
-  [Tutorial](https://fhi-aims-club.gitlab.io/tutorials/sisso-webapp-tutorial/) with a demo project.
+  [Tutorial](https://nomad-at-bifold.github.io/SISSO-AL-app/tutorial/) with a demo project.
 * [Create a plugin](plugins/concepts.md) for your own target property.
 
 ## Citing

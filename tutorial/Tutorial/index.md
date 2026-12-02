@@ -1,6 +1,6 @@
 # SISSO Web App tutorial
 
-The [SISSO active learning workflow](https://gitlab.com/FHI-aims-club/sisso-web-app/sisso-active-learning-workflow)
+The [SISSO active learning workflow](https://github.com/NOMAD-at-BIFOLD/SISSO-AL-app)
 is a web application for artificial-intelligence-guided materials exploration. It trains
 interpretable models of a materials property with the
 [SISSO](https://gitlab.com/sissopp_developers/sissopp) method, and uses them to decide which
@@ -30,13 +30,13 @@ never seen a material like them.
 ## What is not covered
 
 This tutorial is deliberately short. Everything else is in the
-[documentation of the application](https://fhi-aims-club.gitlab.io/sisso-web-app/sisso-active-learning-workflow/):
+[documentation of the application](https://nomad-at-bifold.github.io/SISSO-AL-app/):
 
 * the installation in detail, the configuration and the deployment;
-* the [walkthrough](https://fhi-aims-club.gitlab.io/sisso-web-app/sisso-active-learning-workflow/usage/walkthrough/)
+* the [walkthrough](https://nomad-at-bifold.github.io/SISSO-AL-app/usage/walkthrough/)
   of all the pages and options;
-* the [calculations with FHI-aims](https://fhi-aims-club.gitlab.io/sisso-web-app/sisso-active-learning-workflow/usage/fhi-aims/);
-* [creating a plugin](https://fhi-aims-club.gitlab.io/sisso-web-app/sisso-active-learning-workflow/plugins/concepts/)
+* the [calculations with FHI-aims](https://nomad-at-bifold.github.io/SISSO-AL-app/usage/fhi-aims/);
+* [creating a plugin](https://nomad-at-bifold.github.io/SISSO-AL-app/plugins/concepts/)
   for your own target property.
 
 The fundamentals of the SISSO method are described in R. Ouyang *et al.*,

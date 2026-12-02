@@ -57,7 +57,7 @@ although none of the 200 materials it was trained on is above 1.3 eV/Å^3^.
   same when the best candidates are used up?
 
 The strategies and their formulas are described in
-[Acquisition strategies](https://fhi-aims-club.gitlab.io/sisso-web-app/sisso-active-learning-workflow/usage/acquisition/).
+[Acquisition strategies](https://nomad-at-bifold.github.io/SISSO-AL-app/usage/acquisition/).
 
 The data of a project, including the tables with the acquired materials and all the SISSO
 models, can be downloaded in the **Downloads** page.

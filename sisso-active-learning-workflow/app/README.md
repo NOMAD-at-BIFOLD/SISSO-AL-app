@@ -7,7 +7,7 @@ first-principles calculations with [FHI-aims](https://fhi-aims.org), run with
 
 This is the Python package of the application. The installation and usage instructions
 are given in the `README.md` file in the 
-[root folder](https://gitlab.com/FHI-aims-club/sisso-web-app/sisso-active-learning-workflow.git) of 
+[root folder](https://github.com/NOMAD-at-BIFOLD/SISSO-AL-app) of 
 the source repository.
 
 SISSO++ with Python bindings (`sissopp`) is required, but it is not available on PyPI and

@@ -16,8 +16,8 @@ application itself.
 
 ## Documentation
 
-The documentation is in the [`docs`](docs/index.md) folder and is published with 
-[GitLab Pages](https://fhi-aims-club.gitlab.io/sisso-web-app/sisso-active-learning-workflow/):
+The documentation is in the [`docs`](docs/index.md) folder and is published with
+[GitHub Pages](https://nomad-at-bifold.github.io/SISSO-AL-app/):
 
 * [Installation](docs/installation/prerequisites.md) and
   [configuration](docs/installation/configuration.md);
@@ -36,23 +36,23 @@ a [jobflow-remote](docs/installation/jobflow-remote.md) project are also needed.
 conda create -n sisso-app -c conda-forge python=3.12 sissopp
 conda activate sisso-app
 
-git clone https://gitlab.com/FHI-aims-club/sisso-web-app/sisso-active-learning-workflow.git
-cd sisso-active-learning-workflow
+git clone https://github.com/NOMAD-at-BIFOLD/SISSO-AL-app.git
+cd SISSO-AL-app/sisso-active-learning-workflow
 pip install ./app
 ```
 
 The application then needs at least one _plugin_ to be installed. There are 4 plugins available in
-[SISSO Web App](https://gitlab.com/FHI-aims-club/sisso-web-app) project:
+the [`modules`](../modules/) folder of the repository:
 
- - [Cohesive energy for single perovskites](https://gitlab.com/FHI-aims-club/sisso-web-app/sisso-al-module_cohesive-energy.git)
- - [Bulk modulus for single perovskites](https://gitlab.com/FHI-aims-club/sisso-web-app/sisso-al-module_bulk-modulus.git)
- - [Bulk modulus for double perovskites](https://gitlab.com/FHI-aims-club/sisso-web-app/sisso-al-module_bulk-modulus-double-perovskites.git)
- - [Pourbaix energy for acid-stable oxides](https://gitlab.com/FHI-aims-club/sisso-web-app/sisso-al-module_pourbaix-energy.git)
+ - [Cohesive energy for single perovskites](../modules/sisso-al-module_cohesive-energy/)
+ - [Bulk modulus for single perovskites](../modules/sisso-al-module_bulk-modulus/)
+ - [Bulk modulus for double perovskites](../modules/sisso-al-module_bulk-modulus-double-perovskites/)
+ - [Pourbaix energy for acid-stable oxides](../modules/sisso-al-module_pourbaix-energy/)
 
 Install one or several of those, for example
 
 ```bash
-pip install git+https://gitlab.com/FHI-aims-club/sisso-web-app/sisso-al-module_bulk-modulus.git
+pip install ../modules/sisso-al-module_bulk-modulus
 ```
 
 or [write your own](docs/plugins/concepts.md). Then start the application:

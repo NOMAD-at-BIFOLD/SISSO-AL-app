@@ -1,11 +1,11 @@
 site_name: SISSO Active Learning Workflow
 site_description: Web application for SISSO-based active learning of materials properties with atomate2 and FHI-aims
 
-# The documentation is published with GitLab Pages; set the URLs of the public project here.
-site_url: https://fhi-aims-club.gitlab.io/sisso-web-app/sisso-active-learning-workflow
-repo_url: https://gitlab.com/FHI-aims-club/sisso-web-app/sisso-active-learning-workflow
-repo_name: GitLab
-edit_uri: -/edit/main/docs/
+# The documentation is published with GitHub Pages, see .github/workflows/docs.yml.
+site_url: https://nomad-at-bifold.github.io/SISSO-AL-app/
+repo_url: https://github.com/NOMAD-at-BIFOLD/SISSO-AL-app
+repo_name: GitHub
+edit_uri: edit/main/sisso-active-learning-workflow/docs/
 
 site_dir: public
 docs_dir: docs

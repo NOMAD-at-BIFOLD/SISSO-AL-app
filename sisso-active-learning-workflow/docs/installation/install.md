@@ -2,13 +2,14 @@
 
 ## The application
 
-The Python package of the application resides in the `app` folder of the repository.
+The Python package of the application resides in the `sisso-active-learning-workflow/app`
+folder of the repository.
 Activate the environment with `sissopp` (see the [prerequisites](prerequisites.md)), clone
 the repository and install the package:
 
 ```bash
-git clone https://gitlab.com/FHI-aims-club/sisso-web-app/sisso-active-learning-workflow.git
-cd sisso-active-learning-workflow
+git clone https://github.com/NOMAD-at-BIFOLD/SISSO-AL-app.git
+cd SISSO-AL-app/sisso-active-learning-workflow
 pip install ./app
 ```
 
@@ -29,27 +30,27 @@ Optional extras:
 
 The application itself does not define any target property. At least one
 [plugin](../plugins/concepts.md) has to be installed into the same environment, after the
-application. These plugins are available in the
-[SISSO Web App](https://gitlab.com/FHI-aims-club/sisso-web-app) group:
+application. These plugins are in the [`modules`](https://github.com/NOMAD-at-BIFOLD/SISSO-AL-app/tree/main/modules) folder of the
+repository:
 
 | Plugin | Target property |
 |--------|-----------------|
-| [sisso-al-module_bulk-modulus](https://gitlab.com/FHI-aims-club/sisso-web-app/sisso-al-module_bulk-modulus) | bulk modulus of cubic ABO3 perovskites |
-| [sisso-al-module_bulk-modulus-double-perovskites](https://gitlab.com/FHI-aims-club/sisso-web-app/sisso-al-module_bulk-modulus-double-perovskites) | bulk modulus of A2BB'O6 double perovskites |
-| [sisso-al-module_cohesive-energy](https://gitlab.com/FHI-aims-club/sisso-web-app/sisso-al-module_cohesive-energy) | cohesive energy of cubic ABO3 perovskites |
-| [sisso-al-module_pourbaix-energy](https://gitlab.com/FHI-aims-club/sisso-web-app/sisso-al-module_pourbaix-energy) | Pourbaix free energy of oxides (stability in acid) |
+| [sisso-al-module_bulk-modulus](https://github.com/NOMAD-at-BIFOLD/SISSO-AL-app/tree/main/modules/sisso-al-module_bulk-modulus) | bulk modulus of cubic ABO3 perovskites |
+| [sisso-al-module_bulk-modulus-double-perovskites](https://github.com/NOMAD-at-BIFOLD/SISSO-AL-app/tree/main/modules/sisso-al-module_bulk-modulus-double-perovskites) | bulk modulus of A2BB'O6 double perovskites |
+| [sisso-al-module_cohesive-energy](https://github.com/NOMAD-at-BIFOLD/SISSO-AL-app/tree/main/modules/sisso-al-module_cohesive-energy) | cohesive energy of cubic ABO3 perovskites |
+| [sisso-al-module_pourbaix-energy](https://github.com/NOMAD-at-BIFOLD/SISSO-AL-app/tree/main/modules/sisso-al-module_pourbaix-energy) | Pourbaix free energy of oxides (stability in acid) |
 
 A plugin can be installed directly from its repository, for example
 
 ```bash
-pip install git+https://gitlab.com/FHI-aims-club/sisso-web-app/sisso-al-module_bulk-modulus.git
+pip install "git+https://github.com/NOMAD-at-BIFOLD/SISSO-AL-app.git#subdirectory=modules/sisso-al-module_bulk-modulus"
 ```
 
-or from a clone of the repository:
+or from the clone of the repository made above (in its `sisso-active-learning-workflow`
+folder):
 
 ```bash
-git clone https://gitlab.com/FHI-aims-club/sisso-web-app/sisso-al-module_bulk-modulus.git
-pip install ./sisso-al-module_bulk-modulus
+pip install ../modules/sisso-al-module_bulk-modulus
 ```
 
 Several plugins can be installed side by side. To use your own target property,

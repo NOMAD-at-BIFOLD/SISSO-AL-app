@@ -1,7 +1,7 @@
 # sisso-al-module_bulk-modulus-double-perovskites
 
 Bulk modulus of double perovskites: a plugin of the
-[SISSO active learning workflow](https://gitlab.com/FHI-aims-club/sisso-web-app/sisso-active-learning-workflow)
+[SISSO active learning workflow](https://github.com/NOMAD-at-BIFOLD/SISSO-AL-app)
 web application for the search for A2BB'O6 double perovskites with a large bulk modulus.
 
 The plugin adds the **Bulk Modulus Double Perovskites** type of project and a demo project to the

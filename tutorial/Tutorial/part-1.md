@@ -58,7 +58,7 @@ of the two atoms, and decreases for a large A atom and for a heavy B atom.
       where the search will go in Part 2.
 
 The parameters of SISSO (**Show SISSO parameters**) are described in the
-[walkthrough](https://fhi-aims-club.gitlab.io/sisso-web-app/sisso-active-learning-workflow/usage/walkthrough/#model-training).
+[walkthrough](https://nomad-at-bifold.github.io/SISSO-AL-app/usage/walkthrough/#model-training).
 The defaults are fine for this tutorial.
 
 Click **Next** to go to the **Active Learning** page, and continue with

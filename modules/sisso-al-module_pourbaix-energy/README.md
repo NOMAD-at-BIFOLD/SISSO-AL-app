@@ -1,7 +1,7 @@
 # sisso-al-module_pourbaix-energy
 
 Pourbaix free energy of oxides: a plugin of the
-[SISSO active learning workflow](https://gitlab.com/FHI-aims-club/sisso-web-app/sisso-active-learning-workflow)
+[SISSO active learning workflow](https://github.com/NOMAD-at-BIFOLD/SISSO-AL-app)
 web application for the search for oxides that are stable in acid, i.e. with a low Pourbaix free energy.
 
 The plugin adds the **Pourbaix Free Energy** type of project and a demo project to the

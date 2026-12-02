@@ -56,7 +56,7 @@ configuration is needed.
 
 ## Existing plugins
 
-The plugins in the [SISSO Web App](https://gitlab.com/FHI-aims-club/sisso-web-app) group can be used as
+The plugins in the [`modules`](https://github.com/NOMAD-at-BIFOLD/SISSO-AL-app/tree/main/modules) folder of the repository can be used as
 examples, see the [list](../installation/install.md#a-plugin).
 
 ## What is next

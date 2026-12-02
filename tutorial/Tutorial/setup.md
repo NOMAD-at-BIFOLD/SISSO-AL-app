@@ -1,7 +1,7 @@
 # Setup
 
 This page is the short version for a Linux machine. If a step does not work, follow the
-[installation chapter of the documentation](https://fhi-aims-club.gitlab.io/sisso-web-app/sisso-active-learning-workflow/installation/prerequisites/),
+[installation chapter of the documentation](https://nomad-at-bifold.github.io/SISSO-AL-app/installation/prerequisites/),
 which explains each of them.
 
 ## 1. An environment with SISSO++
@@ -20,8 +20,8 @@ The application itself does not know any materials property. The bulk modulus of
 perovskites, together with the dataset of this tutorial, comes with a plugin:
 
 ```bash
-pip install "git+https://gitlab.com/FHI-aims-club/sisso-web-app/sisso-active-learning-workflow.git#subdirectory=app"
-pip install git+https://gitlab.com/FHI-aims-club/sisso-web-app/sisso-al-module_bulk-modulus.git
+pip install "git+https://github.com/NOMAD-at-BIFOLD/SISSO-AL-app.git#subdirectory=sisso-active-learning-workflow/app"
+pip install "git+https://github.com/NOMAD-at-BIFOLD/SISSO-AL-app.git#subdirectory=modules/sisso-al-module_bulk-modulus"
 ```
 
 ## 3. MongoDB and jobflow-remote
@@ -37,7 +37,7 @@ docker run -d --name sisso-mongo -p 127.0.0.1:27017:27017 mongo:8
 
 The application also needs a jobflow-remote project, even though no calculations are run in
 this tutorial. Create `~/.jfremote/local.yaml` with the content given in
-[Setting up jobflow-remote](https://fhi-aims-club.gitlab.io/sisso-web-app/sisso-active-learning-workflow/installation/jobflow-remote/#a-local-project)
+[Setting up jobflow-remote](https://nomad-at-bifold.github.io/SISSO-AL-app/installation/jobflow-remote/#a-local-project)
 (change `work_dir` to a folder you can write to), and initialize it:
 
 ```bash
@@ -57,4 +57,4 @@ the demo projects should contain *Actively Search Perovskites with Large Bulk Mo
 
     The usual problems (a red message about SISSO++, an empty list of demo projects, errors
     about the database) are listed in
-    [Running the application](https://fhi-aims-club.gitlab.io/sisso-web-app/sisso-active-learning-workflow/usage/running/#if-something-does-not-work).
+    [Running the application](https://nomad-at-bifold.github.io/SISSO-AL-app/usage/running/#if-something-does-not-work).

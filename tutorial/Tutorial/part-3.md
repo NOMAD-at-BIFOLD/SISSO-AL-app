@@ -17,7 +17,7 @@ the three files a project needs:
 
 Open the spreadsheets to see how they are organized. For your own data you would prepare
 files like these, see
-[Input files](https://fhi-aims-club.gitlab.io/sisso-web-app/sisso-active-learning-workflow/usage/input-files/).
+[Input files](https://nomad-at-bifold.github.io/SISSO-AL-app/usage/input-files/).
 
 ## Create the project
 
@@ -63,10 +63,10 @@ provides for all the elements; they are added for the A and for the B atom.
 * **Calculating instead of copying.** With FHI-aims and a jobflow-remote project set up,
   the **FHI-aims Workflow** calculation method computes the bulk modulus of each acquired
   material with an equation-of-state workflow, see
-  [Calculations with FHI-aims](https://fhi-aims-club.gitlab.io/sisso-web-app/sisso-active-learning-workflow/usage/fhi-aims/).
+  [Calculations with FHI-aims](https://nomad-at-bifold.github.io/SISSO-AL-app/usage/fhi-aims/).
 * **Another property.** A target property is defined by a plugin: the example data, the
   goal of the search and the workflow that calculates the property. Plugins for the
   cohesive energy, for double perovskites and for the stability of oxides in acid are
-  available in the [SISSO Web App group](https://gitlab.com/FHI-aims-club/sisso-web-app);
+  available in the [`modules`](https://github.com/NOMAD-at-BIFOLD/SISSO-AL-app/tree/main/modules) folder of the repository;
   writing your own is described in
-  [Creating your plugin](https://fhi-aims-club.gitlab.io/sisso-web-app/sisso-active-learning-workflow/plugins/concepts/).
+  [Creating your plugin](https://nomad-at-bifold.github.io/SISSO-AL-app/plugins/concepts/).
