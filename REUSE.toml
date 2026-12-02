@@ -15,7 +15,7 @@ SPDX-License-Identifier = "MIT"
 
 # Files added for this repository
 [[annotations]]
-path = ["README.md", "CONTRIBUTING.md", "REUSE.toml", ".gitignore"]
+path = ["README.md", "CONTRIBUTING.md", "REUSE.toml", ".gitignore", ".github/**"]
 SPDX-FileCopyrightText = "2026 NOMAD-Lab"
 SPDX-License-Identifier = "MIT"
 

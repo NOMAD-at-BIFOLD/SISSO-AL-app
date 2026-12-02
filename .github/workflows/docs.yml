@@ -1,0 +1,71 @@
+# Builds the documentation and the tutorial (two MkDocs sites) and publishes them with
+# GitHub Pages:
+#   documentation  https://nomad-at-bifold.github.io/SISSO-AL-app/
+#   tutorial       https://nomad-at-bifold.github.io/SISSO-AL-app/tutorial/
+# It runs only when the documentation, the tutorial or this file change. Pull requests are
+# only built (in strict mode, so that warnings fail the build); pushes to main are built and
+# published. Both sites are always built together: a Pages deployment replaces the whole
+# site, so publishing only one of them would delete the other.
+name: Documentation
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "sisso-active-learning-workflow/docs/**"
+      - "sisso-active-learning-workflow/mkdocs.yml"
+      - "tutorial/**"
+      - ".github/workflows/docs.yml"
+  pull_request:
+    paths:
+      - "sisso-active-learning-workflow/docs/**"
+      - "sisso-active-learning-workflow/mkdocs.yml"
+      - "tutorial/**"
+      - ".github/workflows/docs.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: pages-${{ github.ref }}
+  # cancel outdated pull-request builds, but let a deployment finish
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+
+      # the same as the docs extra of the app and tutorial/requirements.txt
+      - name: Install MkDocs
+        run: pip install "mkdocs>=1.6,<2" mkdocs-material
+
+      - name: Build the documentation
+        run: mkdocs build --strict -f sisso-active-learning-workflow/mkdocs.yml -d "$GITHUB_WORKSPACE/site"
+
+      - name: Build the tutorial
+        run: mkdocs build --strict -f tutorial/mkdocs.yml -d "$GITHUB_WORKSPACE/site/tutorial"
+
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: site
+
+  deploy:
+    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v5
