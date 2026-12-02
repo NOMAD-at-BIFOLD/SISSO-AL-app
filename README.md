@@ -25,22 +25,26 @@ Current modules:
 * [cohesive energy](modules/sisso-al-module_cohesive-energy/), demo with ABO3 perovskites;
 * [Pourbaix free energy](modules/sisso-al-module_pourbaix-energy/), demo with acid-stable oxides.
 
-A hands-on [tutorial](tutorial/Tutorial/index.md) walks you through a demo project. You can
-also [create your own plugin](sisso-active-learning-workflow/docs/plugins/concepts.md) for
+A hands-on [tutorial](https://nomad-at-bifold.github.io/SISSO-AL-app/tutorial/) walks you through a demo project. You can
+also [create your own plugin](https://nomad-at-bifold.github.io/SISSO-AL-app/plugins/concepts/) for
 any material property of interest; see [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## Documentation
 
-* [Installation](sisso-active-learning-workflow/docs/installation/prerequisites.md) and
-  [configuration](sisso-active-learning-workflow/docs/installation/configuration.md);
-* [Usage](sisso-active-learning-workflow/docs/usage/walkthrough.md), with a walkthrough of all the pages;
-* [Creating your plugin](sisso-active-learning-workflow/docs/plugins/concepts.md);
-* [Deployment and security](sisso-active-learning-workflow/docs/deployment.md);
-* [Testing](sisso-active-learning-workflow/docs/development/testing.md) and the rest of the
-  development documentation;
-* [Tutorial](tutorial/Tutorial/index.md).
+The documentation is published at <https://nomad-at-bifold.github.io/SISSO-AL-app/>, and the tutorial at
+<https://nomad-at-bifold.github.io/SISSO-AL-app/tutorial/>:
 
-The documentation and the tutorial are MkDocs sites:
+* [Installation](https://nomad-at-bifold.github.io/SISSO-AL-app/installation/prerequisites/) and
+  [configuration](https://nomad-at-bifold.github.io/SISSO-AL-app/installation/configuration/);
+* [Usage](https://nomad-at-bifold.github.io/SISSO-AL-app/usage/walkthrough/), with a walkthrough of all the pages;
+* [Creating your plugin](https://nomad-at-bifold.github.io/SISSO-AL-app/plugins/concepts/);
+* [Deployment and security](https://nomad-at-bifold.github.io/SISSO-AL-app/deployment/);
+* [Testing](https://nomad-at-bifold.github.io/SISSO-AL-app/development/testing/) and the rest of the
+  development documentation;
+* [Tutorial](https://nomad-at-bifold.github.io/SISSO-AL-app/tutorial/).
+
+Both are MkDocs sites, with their sources in [`sisso-active-learning-workflow/docs/`](sisso-active-learning-workflow/docs/) and
+[`tutorial/Tutorial/`](tutorial/Tutorial/). To preview them locally:
 `mkdocs serve -f sisso-active-learning-workflow/mkdocs.yml` and `mkdocs serve -f tutorial/mkdocs.yml`.
 
 ## Quick start
