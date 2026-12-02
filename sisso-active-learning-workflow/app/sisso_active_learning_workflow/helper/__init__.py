@@ -1,0 +1,2 @@
+from sisso_active_learning_workflow.helper.settings import sisso_active_learning_workflow_settings
+SETTINGS = sisso_active_learning_workflow_settings()

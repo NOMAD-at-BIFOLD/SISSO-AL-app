@@ -1,0 +1,14 @@
+# Build files, __pycache__ and the built documentation are ignored by the .gitignore of
+# each folder; this file covers what is created at the top level.
+
+# background-callback cache of sisso-app, created in the folder it is started from
+cache/
+
+# virtual environments
+.venv/
+venv/
+
+# editors and OS
+.idea/
+.vscode/
+.DS_Store

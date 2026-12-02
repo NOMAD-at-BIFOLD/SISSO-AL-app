@@ -1,0 +1,41 @@
+site_name: SISSO Web App tutorial
+site_description: Active learning of materials properties with the SISSO web application
+
+site_dir: public
+
+site_url: https://fhi-aims-club.gitlab.io/tutorials/sisso-webapp-tutorial
+
+nav:
+  - Home: index.md
+  - Setup: setup.md
+  - "Part 1: A SISSO model": part-1.md
+  - "Part 2: Active learning": part-2.md
+  - "Part 3: Your own project": part-3.md
+
+theme:
+  name: material
+  features:
+    - navigation.top
+    - navigation.footer
+    - content.code.copy
+
+# This is the main directory of the Tutorials. All content for the pages need
+# to be in that folder.
+docs_dir: Tutorial
+
+repo_url: https://gitlab.com/FHI-aims-club/tutorials/sisso-webapp-tutorial
+
+repo_name: 'GitLab'
+edit_uri: '-/edit/main/Tutorial/'
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - tables
+  - toc:
+      permalink: true
+  - pymdownx.caret
+  - pymdownx.details
+  - pymdownx.highlight
+  - pymdownx.superfences
+  - pymdownx.tilde

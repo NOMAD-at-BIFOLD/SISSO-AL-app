@@ -1,0 +1,84 @@
+cff-version: 1.2.0
+message: >-
+  If you use this software, please cite it using the metadata from this file,
+  together with the SISSO method and its SISSO++ implementation given in the references.
+type: software
+title: "SISSO Active Learning Workflow"
+abstract: >-
+  A web application for artificial-intelligence-guided materials exploration. It combines
+  symbolic regression with SISSO and first-principles calculations with FHI-aims, run with
+  atomate2, in an active learning loop.
+authors:
+  - family-names: Yao
+    given-names: Yi
+    affiliation: "Molecular Simulations from First Principles e.V."
+  - family-names: Lion
+    given-names: Konstantin
+    affiliation: "Molecular Simulations from First Principles e.V."
+  - family-names: Sobolev
+    given-names: Andrei
+    affiliation: "Molecular Simulations from First Principles e.V."
+version: 1.0.0
+date-released: "2026-10-12"
+license: MIT
+repository-code: "https://gitlab.com/FHI-aims-club/sisso-web-app/sisso-active-learning-workflow"
+keywords:
+  - SISSO
+  - FHI-aims
+  - active learning
+  - symbolic regression
+  - materials science
+references:
+  - type: article
+    title: >-
+      SISSO: A compressed-sensing method for identifying the best low-dimensional
+      descriptor in an immensity of offered candidates
+    authors:
+      - family-names: Ouyang
+        given-names: Runhai
+      - family-names: Curtarolo
+        given-names: Stefano
+      - family-names: Ahmetcik
+        given-names: Emre
+      - family-names: Scheffler
+        given-names: Matthias
+      - family-names: Ghiringhelli
+        given-names: Luca M.
+    journal: "Physical Review Materials"
+    volume: 2
+    start: "083802"
+    year: 2018
+    doi: 10.1103/PhysRevMaterials.2.083802
+  - type: article
+    title: >-
+      SISSO++: A C++ Implementation of the Sure-Independence Screening and Sparsifying
+      Operator Approach
+    authors:
+      - family-names: Purcell
+        given-names: Thomas A. R.
+      - family-names: Scheffler
+        given-names: Matthias
+      - family-names: Carbogno
+        given-names: Christian
+      - family-names: Ghiringhelli
+        given-names: Luca M.
+    journal: "Journal of Open Source Software"
+    volume: 7
+    issue: 71
+    start: "3960"
+    year: 2022
+    doi: 10.21105/joss.03960
+  - type: article
+    title: >-
+      Materials-Discovery Workflows Guided by Symbolic Regression: Identifying Acid-Stable
+      Oxides for Electrocatalysis
+    authors:
+      - family-names: Nair
+        given-names: Akhil S.
+      - family-names: Foppa
+        given-names: Lucas
+      - family-names: Scheffler
+        given-names: Matthias
+    year: 2024
+    doi: 10.48550/arXiv.2412.05947
+    notes: "arXiv:2412.05947. The active learning workflow of the application is based on this work."

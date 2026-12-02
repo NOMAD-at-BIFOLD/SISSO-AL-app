@@ -1,0 +1,8 @@
+lattice_vector 4.0 0.0 0.0
+lattice_vector 0.0 4.0 0.0
+lattice_vector 0.0 0.0 4.0
+atom_frac 0.5 0.5 0.5 [A]
+atom_frac 0.0 0.0 0.0 [B]
+atom_frac 0.5 0.0 0.0 O
+atom_frac 0.0 0.5 0.0 O
+atom_frac 0.0 0.0 0.5 O

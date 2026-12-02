@@ -1,0 +1,8 @@
+*.*~
+env/*
+
+# IDE settings
+.idea/
+
+# built site
+public/

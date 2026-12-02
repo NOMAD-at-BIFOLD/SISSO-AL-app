@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sisso-al-module_pourbaix-energy"
+version = "0.0.1"
+description = "Plugin of the SISSO active learning workflow: the Pourbaix free energy of oxides"
+readme = "README.md"
+license = "MIT AND CC-BY-4.0"
+license-files = ["LICENSE.txt", "LICENSES/*"]
+requires-python = ">=3.11"
+authors = [
+    { name = "Yi Yao" },
+]
+dependencies = [
+    "sisso-active-learning-workflow>=1.0.0",
+    "ase>=3.26",
+    "numpy",
+    "pymatgen",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+namespaces = true
+
+[tool.setuptools.package-data]
+sisso_active_learning_workflow_modules = [
+    "module_pourbaix_energy/assets/*",
+    "module_pourbaix_energy/assets/example/*",
+]

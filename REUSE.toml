@@ -1,0 +1,94 @@
+# Copyright and licence of every file of this repository, in the REUSE format
+# (https://reuse.software). The texts of the licences are in LICENSES/.
+# Check with: pip install reuse && reuse lint
+#
+# When several annotations match a file, the last one in this file applies. A file with
+# its own SPDX header is described by its header instead (see "Licence" in README.md).
+version = 1
+
+# Default: everything copied from the repositories of Molecular Simulations from First
+# Principles e.V. (MS1P) on 2 December 2026, unless an annotation below says otherwise.
+[[annotations]]
+path = "**"
+SPDX-FileCopyrightText = "2024-2026 Molecular Simulations from First Principles e.V."
+SPDX-License-Identifier = "MIT"
+
+# Files added for this repository
+[[annotations]]
+path = ["README.md", "CONTRIBUTING.md", "REUSE.toml", ".gitignore"]
+SPDX-FileCopyrightText = "2026 NOMAD-Lab"
+SPDX-License-Identifier = "MIT"
+
+# MS1P files that quote the copyright notice of the NOMAD atomic-features data in their
+# text: the quote describes the data file, not these files
+[[annotations]]
+path = [
+    "sisso-active-learning-workflow/app/sisso_active_learning_workflow/helper/atomic_features.py",
+    "sisso-active-learning-workflow/app/sisso_active_learning_workflow/helper/data/atomic_features/README.md",
+    "sisso-active-learning-workflow/docs/usage/atomic-features.md",
+]
+precedence = "override"
+SPDX-FileCopyrightText = "2024-2026 Molecular Simulations from First Principles e.V."
+SPDX-License-Identifier = "MIT"
+
+# Predefined atomic features, copied unmodified from the NOMAD atomic-features-package
+# (see the README.md and LICENSE.txt next to the file)
+[[annotations]]
+path = "sisso-active-learning-workflow/app/sisso_active_learning_workflow/helper/data/atomic_features/no_spin_pbesol_really_tight.csv"
+SPDX-FileCopyrightText = "2021 nomad-lab"
+SPDX-License-Identifier = "MIT"
+
+# Two images of the home page, adapted from Figure 1 of A. S. Nair, L. Foppa and
+# M. Scheffler, arXiv:2412.05947 (2024); the changes are listed in ATTRIBUTION.md next to them
+[[annotations]]
+path = [
+    "sisso-active-learning-workflow/app/sisso_active_learning_workflow/assets/SISSO_materials_genes.jpg",
+    "sisso-active-learning-workflow/app/sisso_active_learning_workflow/assets/SISSO_mapping.jpg",
+]
+SPDX-FileCopyrightText = [
+    "2024 A. S. Nair, L. Foppa, M. Scheffler (original figure)",
+    "2024-2026 Molecular Simulations from First Principles e.V. (adaptation)",
+]
+SPDX-License-Identifier = "CC-BY-4.0"
+
+# Example data of the bulk-modulus and cohesive-energy plugins: the dataset of L. Foppa et
+# al., Phys. Rev. Lett. 129, 055301 (2022), see "Origin of the data" in each plugin's README.md
+[[annotations]]
+path = [
+    "modules/sisso-al-module_bulk-modulus/src/**/assets/**",
+    "modules/sisso-al-module_cohesive-energy/src/**/assets/**",
+]
+SPDX-FileCopyrightText = [
+    "2022 L. Foppa, T. A. R. Purcell, S. V. Levchenko, M. Scheffler, L. M. Ghiringhelli (dataset)",
+    "2024-2026 Molecular Simulations from First Principles e.V. (preparation of the example)",
+]
+SPDX-License-Identifier = "CC-BY-4.0"
+
+# Example data of the double-perovskite plugin: the dataset of L. Foppa and M. Scheffler,
+# Phys. Rev. Materials 10, 093601 (2026), and bulk moduli provided by Yi Yao, see
+# "Origin of the data" in the plugin's README.md
+[[annotations]]
+path = "modules/sisso-al-module_bulk-modulus-double-perovskites/src/**/assets/**"
+SPDX-FileCopyrightText = [
+    "2026 L. Foppa, M. Scheffler (dataset)",
+    "2024-2026 Molecular Simulations from First Principles e.V. (bulk moduli by Yi Yao, preparation of the example)",
+]
+SPDX-License-Identifier = "CC-BY-4.0"
+
+# Example archive of the Pourbaix plugin: its spreadsheets (MIT, like the plugin) and the
+# PBEsol structural database of A. S. Nair, L. Foppa and M. Scheffler, arXiv:2504.20812
+# (2025), doi:10.6084/m9.figshare.28375538 (CC BY 4.0), see the plugin's README.md
+[[annotations]]
+path = "modules/sisso-al-module_pourbaix-energy/src/**/assets/example.tar.gz"
+SPDX-FileCopyrightText = [
+    "2025 A. S. Nair, L. Foppa, M. Scheffler (structural database)",
+    "2024-2026 Molecular Simulations from First Principles e.V. (spreadsheets)",
+]
+SPDX-License-Identifier = "MIT AND CC-BY-4.0"
+
+# The tutorial: its authors have not stated a licence yet, see
+# LICENSES/LicenseRef-SISSO-WebApp-Tutorial.txt
+[[annotations]]
+path = "tutorial/**"
+SPDX-FileCopyrightText = "2025-2026 Andrei Sobolev, Molecular Simulations from First Principles e.V."
+SPDX-License-Identifier = "LicenseRef-SISSO-WebApp-Tutorial"

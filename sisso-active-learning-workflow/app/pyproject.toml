@@ -1,0 +1,68 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sisso-active-learning-workflow"
+version = "1.0.0"
+description = "Web application for SISSO-based active learning of materials properties with atomate2 and FHI-aims"
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.11"
+authors = [
+    { name = "Yi Yao" },
+    { name = "Konstantin Lion" },
+    { name = "Andrei Sobolev" },
+]
+keywords = ["SISSO", "FHI-aims", "active learning", "materials science", "dash"]
+classifiers = [
+    "Development Status :: 5 - Production/Stable",
+    "Intended Audience :: Science/Research",
+    "Operating System :: POSIX :: Linux",
+    "Programming Language :: Python :: 3",
+    "Topic :: Scientific/Engineering :: Chemistry",
+    "Topic :: Scientific/Engineering :: Physics",
+]
+# sissopp (SISSO++ with Python bindings) is also required to train the models, but it
+# is not available on PyPI: install it from conda-forge
+# (`conda install -c conda-forge sissopp`) or from source
+# (https://gitlab.com/sissopp_developers/sissopp). The app starts without it and
+# shows a message.
+dependencies = [
+    "ase>=3.26",
+    # FHI-aims workflows used by the plugins
+    "atomate2[aims]>=0.1.5",
+    "dash[diskcache]>=2.18,<3",
+    "dash_ag_grid",
+    "dash_bootstrap_components<2",
+    "flask",
+    "jobflow_remote",
+    "monty",
+    "numpy",
+    "pandas",
+    "plotly",
+    "pydantic>=2",
+    "pydantic-settings",
+    "pymongo",
+    "scikit_learn",
+    "scipy",
+    "tabulate",
+]
+
+[project.scripts]
+sisso-app = "sisso_active_learning_workflow.app:main"
+
+[project.optional-dependencies]
+# background callbacks with Celery and Redis (used if REDIS_URL is set)
+celery = ["dash[celery]>=2.18,<3"]
+tests = ["pytest", "mongomock"]
+docs = ["mkdocs>=1.6,<2", "mkdocs-material"]
+
+[tool.setuptools.packages.find]
+include = ["sisso_active_learning_workflow*"]
+
+[tool.setuptools.package-data]
+sisso_active_learning_workflow = [
+    "assets/*",
+    "helper/data/atomic_features/*",
+]

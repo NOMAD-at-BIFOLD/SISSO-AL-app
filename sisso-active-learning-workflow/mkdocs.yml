@@ -1,0 +1,78 @@
+site_name: SISSO Active Learning Workflow
+site_description: Web application for SISSO-based active learning of materials properties with atomate2 and FHI-aims
+
+# The documentation is published with GitLab Pages; set the URLs of the public project here.
+site_url: https://fhi-aims-club.gitlab.io/sisso-web-app/sisso-active-learning-workflow
+repo_url: https://gitlab.com/FHI-aims-club/sisso-web-app/sisso-active-learning-workflow
+repo_name: GitLab
+edit_uri: -/edit/main/docs/
+
+site_dir: public
+docs_dir: docs
+
+nav:
+  - Home: index.md
+  - Installation:
+      - Prerequisites: installation/prerequisites.md
+      - Installing the application: installation/install.md
+      - Setting up jobflow-remote: installation/jobflow-remote.md
+      - Configuration: installation/configuration.md
+  - Usage:
+      - Running the application: usage/running.md
+      - Walkthrough: usage/walkthrough.md
+      - Input files: usage/input-files.md
+      - Acquisition strategies: usage/acquisition.md
+      - Predefined atomic features: usage/atomic-features.md
+      - Calculations with FHI-aims: usage/fhi-aims.md
+  - Creating your plugin:
+      - Concepts: plugins/concepts.md
+      - Step by step: plugins/step-by-step.md
+      - Reference: plugins/reference.md
+      - Writing the workflow: plugins/workflow.md
+      - Testing a plugin: plugins/testing.md
+  - Deployment and security: deployment.md
+  - Development:
+      - Testing: development/testing.md
+      - Continuous integration: development/ci.md
+      - Code layout: development/code-layout.md
+      - Contributing: development/contributing.md
+
+theme:
+  name: material
+  features:
+    - navigation.sections
+    - navigation.top
+    - content.code.copy
+  palette:
+    - scheme: default
+      toggle:
+        icon: material/brightness-7
+        name: Switch to dark mode
+    - scheme: slate
+      toggle:
+        icon: material/brightness-4
+        name: Switch to light mode
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - md_in_html
+  - tables
+  - toc:
+      permalink: true
+  - pymdownx.details
+  - pymdownx.highlight
+  - pymdownx.inlinehilite
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format
+  - pymdownx.tabbed:
+      alternate_style: true
+  - pymdownx.arithmatex:
+      generic: true
+
+extra_javascript:
+  - javascripts/mathjax.js
+  - https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js

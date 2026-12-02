@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sisso-al-module_bulk-modulus"
+version = "0.0.1"
+description = "Plugin of the SISSO active learning workflow: the bulk modulus of cubic perovskites"
+readme = "README.md"
+license = "MIT AND CC-BY-4.0"
+license-files = ["LICENSE.txt", "LICENSES/*"]
+requires-python = ">=3.11"
+authors = [
+    { name = "Yi Yao" },
+    { name = "Konstantin Lion" },
+]
+dependencies = [
+    "sisso-active-learning-workflow>=1.0.0",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+namespaces = true
+
+[tool.setuptools.package-data]
+sisso_active_learning_workflow_modules = [
+    "module_bulk_modulus/assets/*",
+    "module_bulk_modulus/assets/example/*",
+]
