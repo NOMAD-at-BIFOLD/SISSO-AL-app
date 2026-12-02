@@ -15,7 +15,7 @@ the [REUSE specification](https://reuse.software), and the licence texts are in
 | predefined atomic features (`.../helper/data/atomic_features/`) | MIT, Copyright (c) 2021 nomad-lab |
 | example data of the plugins (`modules/*/src/**/assets/`) | CC BY 4.0, see "Origin of the data" in each plugin's README (the Pourbaix spreadsheets are MIT) |
 | two images of the home page (`.../assets/SISSO_mapping.jpg`, `SISSO_materials_genes.jpg`) | CC BY 4.0, see `ATTRIBUTION.md` next to them |
-| `tutorial/` | not yet stated by its authors, see [LICENSES/LicenseRef-SISSO-WebApp-Tutorial.txt](LICENSES/LicenseRef-SISSO-WebApp-Tutorial.txt) |
+| `tutorial/` | MIT, MS1P |
 
 Each package folder keeps its own `LICENSE.txt` (and `LICENSES/`), because a package's wheel
 can only include licence files from inside its folder.

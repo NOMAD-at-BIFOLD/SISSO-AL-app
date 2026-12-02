@@ -86,9 +86,8 @@ SPDX-FileCopyrightText = [
 ]
 SPDX-License-Identifier = "MIT AND CC-BY-4.0"
 
-# The tutorial: its authors have not stated a licence yet, see
-# LICENSES/LicenseRef-SISSO-WebApp-Tutorial.txt
+# The tutorial, copied from https://gitlab.com/FHI-aims-club/tutorials/sisso-webapp-tutorial
 [[annotations]]
 path = "tutorial/**"
-SPDX-FileCopyrightText = "2025-2026 Andrei Sobolev, Molecular Simulations from First Principles e.V."
-SPDX-License-Identifier = "LicenseRef-SISSO-WebApp-Tutorial"
+SPDX-FileCopyrightText = "2025-2026 Molecular Simulations from First Principles e.V."
+SPDX-License-Identifier = "MIT"
